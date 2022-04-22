@@ -1,4 +1,4 @@
-**Before beginning, make sure you have the following prerequisites:
+**Before beginning, make sure you have the following prerequisites:**
 * An SSL Certificate in pfx format to use for app-only authentication (note: this can be issued by an internal CA)
 * An account in the Tenant Global Administrators group
 * An Azure subscription
