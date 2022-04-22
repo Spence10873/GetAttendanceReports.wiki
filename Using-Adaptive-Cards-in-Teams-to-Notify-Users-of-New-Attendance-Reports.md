@@ -1,0 +1,1 @@
+**Follow these steps to create a flow to notify your users of new attendance reports via an adaptive card in Teams**
