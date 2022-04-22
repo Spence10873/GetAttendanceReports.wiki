@@ -1,4 +1,4 @@
-An Azure AD App Registration is needed to access the attendance reports via Microsoft Graph, and also to copy the reports to a SharePoint Online Site. Follow these steps to create the App Registration and grant permissions.
+**An Azure AD App Registration is needed to access the attendance reports via Microsoft Graph, and also to copy the reports to a SharePoint Online Site. Follow these steps to create the App Registration and grant permissions.**
 1. Open the [Microsoft Azure Portal](https://portal.azure.com) and sign in using an account in the Tenant Global Admins group.
 1. From the Azure portal, select the "Azure Active Directory" section and choose the option "App registrations".
 1. In the "App registrations" tab you will find the list of Azure AD applications registered in your tenant. Click the "New registration" button in the upper left part of the blade. Next, provide a name for your application and click on "Register" at the bottom of the blade.
