@@ -25,7 +25,10 @@
 1. Next, click "Save", and then click "App files" on the left
 1. Change the drop down, to select "requirements.psd1" instead of "host.json"
 1. Copy all contents from the "requirements.psd1" file in this repo, and overwrite the contents of your existing "requirements.psd1" file
-1. Click "Save", then click "Overview" on the left, then "Restart" near the top
+1. Click "Save", then click "TLS/SSL settings" on the left
+1. Click the "Private Key Certificates (.pfx)" tab, and click "Upload Certificate"
+1. Navigate to your .pfx file, and enter the password, then click "Upload"
+1. Click "Overview" on the left, then "Restart" near the top
 
 
 
