@@ -1,1 +1,1 @@
-Welcome to the GetAttendanceReports wiki!
+Welcome to the GetAttendanceReports wiki! On the right you will find documentation needed when deploying your Azure App Registration and Azure Function, and when granting necessary permissions to download attendance reports from Teams meetings and upload them to a SharePoint Site. If you experience any issues while following the guides provided, or have questions, please submit them [here](https://github.com/Spence10873/GetAttendanceReports/issues)!
